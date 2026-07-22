@@ -1,0 +1,480 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    background:#0f172a;
+    color:#f8fafc;
+    line-height:1.7;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(12px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    z-index:1000;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:28px;
+    font-weight:700;
+}
+
+.logo i{
+    margin-right:8px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:28px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px 60px;
+    background:
+    radial-gradient(circle at top,#1d4ed8,#0f172a 65%);
+}
+
+.hero h3{
+    color:#38bdf8;
+    font-size:24px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin:15px 0;
+}
+
+.hero h2{
+    color:#94a3b8;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#cbd5e1;
+    font-size:18px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+    margin-top:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 34px;
+    margin:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.35s;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-4px);
+}
+
+.btn-outline{
+    background:transparent;
+    border:2px solid #38bdf8;
+}
+
+.btn-outline:hover{
+    background:#38bdf8;
+    color:#0f172a;
+}
+
+/* ===========================
+   GENERAL SECTION
+=========================== */
+
+section{
+    width:88%;
+    max-width:1200px;
+    margin:90px auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-title h2{
+    color:#38bdf8;
+    font-size:42px;
+}
+
+.section-title p{
+    color:#94a3b8;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:35px;
+    backdrop-filter:blur(12px);
+    color:#e2e8f0;
+}
+/* ===========================
+   SKILLS
+=========================== */
+
+.skills-grid,
+.projects-grid,
+.certificate-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.skill-card,
+.project-card,
+.certificate-card,
+.timeline-card,
+.contact-box{
+
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+padding:30px;
+backdrop-filter:blur(12px);
+transition:.35s;
+
+}
+
+.skill-card:hover,
+.project-card:hover,
+.certificate-card:hover,
+.timeline-card:hover,
+.contact-box:hover{
+
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(59,130,246,.30);
+
+}
+
+.skill-card{
+
+text-align:center;
+
+}
+
+.skill-card i{
+
+font-size:45px;
+color:#38bdf8;
+margin-bottom:15px;
+
+}
+
+.skill-card h3{
+
+font-size:20px;
+
+}
+
+/* ===========================
+   PROJECTS
+=========================== */
+
+.project-card i{
+
+font-size:40px;
+color:#38bdf8;
+margin-bottom:15px;
+
+}
+
+.project-card h3{
+
+margin-bottom:12px;
+color:white;
+
+}
+
+.project-card p{
+
+color:#cbd5e1;
+
+}
+
+/* ===========================
+   EDUCATION
+=========================== */
+
+.timeline-card{
+
+text-align:center;
+
+}
+
+.timeline-card i{
+
+font-size:40px;
+color:#38bdf8;
+margin-bottom:15px;
+
+}
+
+.timeline-card span{
+
+display:inline-block;
+margin-top:12px;
+color:#38bdf8;
+font-weight:bold;
+
+}
+
+/* ===========================
+   CERTIFICATES
+=========================== */
+
+.certificate-card{
+
+text-align:center;
+
+}
+
+.certificate-card i{
+
+font-size:45px;
+color:#38bdf8;
+margin-bottom:15px;
+
+}
+
+.certificate-card h3{
+
+margin-bottom:10px;
+
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-box{
+
+text-align:center;
+
+}
+
+.contact-box p{
+
+margin:15px 0;
+font-size:18px;
+
+}
+
+.contact-box i{
+
+color:#38bdf8;
+margin-right:10px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+margin-top:80px;
+padding:30px;
+text-align:center;
+background:#020617;
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+footer p{
+
+color:#94a3b8;
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0f172a;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2563eb;
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#3b82f6;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+padding:15px;
+
+}
+
+nav ul{
+
+margin-top:15px;
+flex-wrap:wrap;
+justify-content:center;
+
+}
+
+nav ul li{
+
+margin:8px;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero h2{
+
+font-size:22px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.section-title h2{
+
+font-size:32px;
+
+}
+
+.buttons{
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+}
+
+.btn{
+
+width:220px;
+text-align:center;
+
+}
+
+}
+.social-links{
+    margin-top:30px;
+}
+
+.social-links a{
+    color:#38bdf8;
+    font-size:32px;
+    margin:0 15px;
+    transition:.3s;
+}
+
+.social-links a:hover{
+    color:#ffffff;
+    transform:translateY(-5px);
+}
+
+.contact-box a{
+    color:#ffffff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.contact-box a:hover{
+    color:#38bdf8;
+}
