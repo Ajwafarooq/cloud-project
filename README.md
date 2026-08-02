@@ -44,20 +44,7 @@ The Global Launch is a cloud computing project focused on deploying a static por
 
 ---
 
-## Project Structure
 
-```text
-cloud-project/
-├── index.html
-├── style.css
-├── home.png
-├── about.png
-├── skill.png
-├── project.png
-├── contact.png
-├── statics3websitehosting.mp4
-└── README.md
-```
 
 ---
 
@@ -89,15 +76,7 @@ cloud-project/
 
 The repository includes a demonstration video showcasing the deployment and functionality of the website.
 
-**Demo Video:** `statics3websitehosting.mp4`
-
----
-
-## Live Website
-
-**AWS S3 Static Website**
-
-http://bucket-name-2006.s3-website.ap-south-1.amazonaws.com/
+https://github.com/user-attachments/assets/e2df08b5-202f-4eb1-ad4f-f3df893ec2e2
 
 ---
 
@@ -121,7 +100,8 @@ National Textile University, Pakistan
 
 **LinkedIn**
 
-https://www.linkedin.com/in/ajwa-farooq-aa0100421/
+https://www.linkedin.com/in/ajwa-farooq-undefined-8ab653426/
+
 
 **GitHub**
 
